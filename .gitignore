@@ -1,0 +1,40 @@
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Данные и модели
+models/
+.cache/
+data/
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.aac
+*.m4a
+*.ogg
+*.flac
+
+# Логи
+logs/
+*.log
+
+# Тестовые файлы
+test_*
+*_test.py
+
+# Конфигурационные файлы с секретами
+config/secrets.py
+*.env
+
