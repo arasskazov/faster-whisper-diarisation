@@ -1,5 +1,5 @@
 # Python
-__pycache__
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
@@ -10,8 +10,6 @@ env/
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Данные и модели
 models/
@@ -30,11 +28,11 @@ data/
 logs/
 *.log
 
-# Тестовые файлы
-test_*
-*_test.py
+# Системные файлы
+.DS_Store
+Thumbs.db
 
-# Конфигурационные файлы с секретами
+# Конфигурация
 config/secrets.py
 *.env
 
